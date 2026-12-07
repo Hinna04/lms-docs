@@ -17,10 +17,15 @@ Nguồn đối chiếu là **DDP LMS Unified Docs v1.0**, 10 trang. Dùng v1.0 �
 ### Điểm cần xác nhận với Product/BA
 
 - PDF đánh dấu các quyết định D01–D21 trong bảng FRS. Bản PDF không diễn giải đầy đủ từng quyết định. Cần chốt chuyển đổi ID, tiến độ và dữ liệu First Attempt từ demo, ánh xạ Points–XP và tương thích các luồng ghi danh, cấp ngoại lệ, webinar.
+  - **D01–D21 & dữ liệu cũ:** Chi tiết các quyết định `D01–D21`, nhất là `D19`, ra sao? Dữ liệu demo sẽ reset hay migrate, và xử lý ID, tiến độ, First Attempt thế nào?
 - Phân biệt tiêu chí **xem hết** với cách đo kỹ thuật. PDF không quy định dung sai heartbeat, phân đoạn được xem, xử lý phát lại/offline hoặc khôi phục phiên. Không dùng ngưỡng demo làm tiêu chí xem hết.
+  - **Đo “xem hết” video:** Tiêu chí nào thay ngưỡng demo, gồm ngưỡng thời lượng, nhịp heartbeat và cách xử lý tua, bỏ đoạn, xem offline hoặc phát lại?
 - Cần chốt thời điểm bắt đầu Chapter, tiến độ mẫu số 0, múi giờ chốt, tie-break Module và thứ tự chốt khi thưởng Chapter làm thay đổi Base Module.
+  - **Points & XP:** Có quy đổi Points sang XP hoặc dùng Points làm mốc mở khóa không? Chốt theo thứ tự nào khi thưởng Chapter làm đổi Base Module?
+  - **Chốt tháng & đồng hạng:** Kỳ tháng dương lịch chốt theo múi giờ và thời điểm nào? Khi Module có đồng điểm (`tie`), thứ hạng được xác định ra sao?
 - PDF dùng ký hiệu `Q_C` cho điểm xếp hạng ở trang 5 và cờ thưởng ở trang 6. Công thức trong GitBook dùng `R_C` cho cờ thưởng để tránh nhầm.
 - Ví dụ đặt tên file PDF có mẫu đầy đủ và ví dụ rút gọn thiếu ShortName. Màn hiển thị Module Textbook còn chờ UI/UX. Logic chọn bài cá nhân hóa chờ D19.
+  - **UI & tên file:** Khi nào có thiết kế UI/UX cho màn Module Textbook? Tên file phải theo mẫu đầy đủ hay có thể rút gọn, bỏ `ShortName`?
 
 ### Kiểm thử liên chức năng
 
