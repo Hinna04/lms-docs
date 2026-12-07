@@ -1,5 +1,9 @@
 # Loại thưởng và cấp độ XP
 
+### Points và XP
+
+[Points học tập v1.0](points-va-xep-hang-thang.md) dùng Duration và hệ số độ khó Lesson, sau đó cộng delta thưởng. Cấp độ XP demo dùng mốc tổng XP. PDF chưa quy định ánh xạ Points–XP, mốc cấp XP hay cách chuyển số dư.
+
 ### Mục đích
 
 Mô tả các loại phần thưởng trong LMS, kết quả khi phần thưởng được cấp và cách tổng điểm XP xác định cấp độ của học viên.

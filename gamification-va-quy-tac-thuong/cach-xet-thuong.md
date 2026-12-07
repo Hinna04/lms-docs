@@ -1,5 +1,9 @@
 # Cách xét thưởng
 
+### Xét Points v1.0
+
+Hoàn thành Lesson hợp lệ kích hoạt Base Points. Thưởng tốc độ xét thời lượng và thưởng xếp hạng xét sau kỳ chốt tháng theo [công thức Points](points-va-xep-hang-thang.md). Webinar và khảo sát thuộc quy tắc XP hiện có, nằm ngoài phép tính Points học tập v1.0.
+
 ### Mục đích
 
 Mô tả cách LMS dùng sự kiện học tập để kiểm tra điều kiện, xác định học viên đủ tiêu chí và tạo khoản thưởng theo quy tắc đã cấu hình.

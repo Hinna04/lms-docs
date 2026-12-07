@@ -1,5 +1,9 @@
 # Quản lý khóa học và thư viện
 
+### Biên tập và duyệt nội dung v1.0
+
+Quản lý theo [Module → Chapter → Lesson và Lesson Library](../cau-truc-noi-dung-hoc.md). Biên tập nhập độ khó Lesson và nội dung nguồn. Các số liệu dẫn xuất do bộ tính cập nhật. Bản sửa chỉ xuất bản sau duyệt. Sửa Article cần rà soát Video, Quiz và Key Takeaways, tái tổng hợp Chapter Book và Module Textbook. Thay đổi Estimated Duration không hồi tố Points đã cấp.
+
 ### Mục đích và quyền truy cập
 
 Người có quyền `content` có thể mở màn hình **Khóa học** và **Thư viện và danh mục**. Giảng viên chỉ được sửa khóa học do mình sở hữu. Khi nhận yêu cầu chỉnh sửa, máy chủ kiểm tra chủ sở hữu khóa dựa trên tài khoản đang đăng nhập.

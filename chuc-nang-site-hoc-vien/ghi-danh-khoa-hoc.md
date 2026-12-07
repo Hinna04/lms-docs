@@ -1,5 +1,9 @@
 # Ghi danh khóa học
 
+### Phạm vi cấp độ XP
+
+Luồng bên dưới mô tả đặc tả ghi danh hiện có. v1.0 bổ sung Difficulty và Points học tập. Ngưỡng tự ghi danh theo các đại lượng mới chưa được PDF quy định.
+
 #### Mục đích
 
 Cho phép học viên tự ghi danh vào khóa học khi đạt cấp độ XP tối thiểu của khóa.

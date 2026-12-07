@@ -1,5 +1,9 @@
 # Webinar
 
+### Phạm vi LMS Core v1.0
+
+Live Sessions nằm ngoài Estimated Duration, Points Gain và Progress Tracking của LMS Core. Các quy tắc tham dự và XP demo bên dưới thuộc luồng webinar hiện có.
+
 ### Mục đích
 
 Webinar là buổi học trực tuyến có diễn giả, lịch trình, tài liệu và phần hỏi đáp. Mỗi buổi gắn với một khóa học liên quan và các danh mục, có sức chứa và cấp độ XP tối thiểu để đăng ký.

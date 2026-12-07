@@ -1,5 +1,9 @@
 # Bộ đề xuất
 
+### Cá nhân hóa theo F15 v1.0
+
+Theo chủ đề, dùng sở thích từ khảo sát để đề xuất Course/Path. Theo cấp độ, dùng bài kiểm tra kiến thức và kỳ vọng để đề xuất Path. Kết quả tham chiếu Lesson ID hợp lệ trong Lesson Library. Logic chọn bài của F15 chờ Product chốt D19. Bảng trọng số bên dưới mô tả bộ đề xuất hiện có.
+
 ### Mục đích
 
 Đề xuất khóa học và webinar phù hợp trên trang chủ học viên dựa trên hồ sơ, hoạt động học và điều kiện tham gia. Hệ thống thực hiện theo ba bước **lọc nội dung đủ điều kiện → chấm điểm → chọn nội dung hiển thị**.

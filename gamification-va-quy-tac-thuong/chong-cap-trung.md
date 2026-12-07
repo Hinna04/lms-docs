@@ -1,5 +1,9 @@
 # Chống cấp trùng
 
+### Chống cộng trùng Points v1.0
+
+Base chỉ cấp một lần theo học viên và Lesson gốc. Khi cộng thưởng Chapter/Module, sổ cái chỉ ghi delta theo [Points và xếp hạng tháng](points-va-xep-hang-thang.md). Kiểm tra gửi lại sự kiện, xử lý đồng thời, học Lesson qua Path và chạy lại tác vụ chốt tháng. Các quy tắc `withdrawn` và `once` bên dưới mô tả phần thưởng của demo.
+
 ### Mục đích
 
 Bảo đảm LMS chỉ tạo một khoản thưởng cho cùng một lần đủ điều kiện, kể cả khi hệ thống nhận lại sự kiện đã xử lý.

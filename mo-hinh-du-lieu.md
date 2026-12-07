@@ -12,11 +12,25 @@ Trang này liệt kê các đối tượng trạng thái của bản demo LMS Đ
 
 <table data-header-hidden data-search="true"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td>Đối tượng</td><td>Trường chính</td><td>Quy tắc và ghi chú</td></tr><tr><td><code>webinars</code> — Buổi webinar</td><td><code>id</code>, <code>title</code>, <code>desc</code>, <code>spk</code>, <code>at</code>, <code>dur</code>, <code>status</code>, <code>aud</code>, <code>cap</code>, <code>courseId</code>, <code>cats</code>, <code>agenda</code>, <code>mats</code>, <code>replay</code>, <code>minLevel</code>, <code>minPct</code>, <code>live</code>, <code>rem24</code>, <code>remAt</code></td><td><code>spk</code> gồm <code>name</code> và <code>role</code>. <code>minLevel</code> là cấp XP tối thiểu từ 0 đến 4. <code>aud</code> phục vụ tương thích và luôn chứa cả ba nhóm.</td></tr><tr><td><code>wreg</code> — Đăng ký webinar</td><td><code>id</code>, <code>wid</code>, <code>userId</code>, <code>at</code>, <code>state</code>, <code>mode</code>, <code>minutes</code>, <code>pct</code>, <code>replayPct</code>, <code>watched</code>, <code>replayPos</code>, <code>ask</code>, <code>inRoom</code>, <code>joinedMin</code>, <code>walkin</code>, <code>late</code></td><td><code>state</code> gồm <code>registered</code>, <code>attended</code>, <code>partial</code>, <code>absent</code>, <code>cancelled</code>.</td></tr><tr><td><code>wqa</code> — Hỏi đáp webinar</td><td><code>id</code>, <code>wid</code>, <code>userId</code>, <code>name</code>, <code>text</code>, <code>at</code>, <code>state</code>, <code>answer</code>, <code>by</code>, <code>pre</code></td><td><code>state</code> gồm <code>open</code>, <code>answered</code>, <code>skipped</code>. <code>pre</code> đánh dấu câu hỏi gửi trước buổi.</td></tr><tr><td><code>rules</code>, <code>rewards</code> — Quy tắc và khoản thưởng</td><td>Xem trang <strong>Gamification và quy tắc thưởng</strong></td><td><code>rewards.hist</code> lưu lịch sử chuyển trạng thái, <code>rewards.key</code> phục vụ chống cấp trùng.</td></tr><tr><td><code>notifs</code>, <code>audit</code>, <code>integ logs</code> — Thông báo và nhật ký</td><td>Tiêu đề, nội dung, loại, thời điểm, người thực hiện</td><td><code>audit</code> chỉ thêm bản ghi mới. Bản ghi đã lưu được giữ nguyên.</td></tr></tbody></table>
 
+### Dữ liệu nghiệp vụ LMS Core v1.0
+
+Các tên dưới đây mô tả dữ liệu logic theo PDF. Tên bảng vật lý và kế hoạch chuyển dữ liệu demo cần được xác nhận khi triển khai.
+
+| Đối tượng | Dữ liệu và ràng buộc |
+| --- | --- |
+| Module, Chapter, Lesson | ID nội dung ổn định, quan hệ ba cấp, độ khó, giây Estimated và metadata theo [cấu trúc 10/11/13](cau-truc-noi-dung-hoc.md). Path lưu tham chiếu Lesson gốc. |
+| Kết quả học viên theo Lesson | Learner ID và Lesson ID, Video Completed, First Attempt Score bất biến, Best Score, trạng thái và thời điểm hoàn thành, dấu vết cấp Base một lần. |
+| Hoàn thành Chapter/Module | Số Lesson xong và tổng Lesson, Start/Completion timestamps cấp Chapter, Actual Chapter và tổng Actual Module, điều kiện Speed. |
+| Points và xếp hạng | Sổ cái delta, loại khoản, học viên và nội dung gốc để chống cộng trùng. Kỳ tháng và dữ liệu chốt cho mỗi Chapter/Module, điểm xếp hạng, thứ hạng, cờ Speed/Ranking. Dữ liệu đã cấp giữ nguyên khi Estimated thay đổi. |
+| Chứng nhận và huy hiệu | Chương trình Module/Path, học viên, trạng thái cấp/thu hồi. Chứng nhận có ID xác thực công khai duy nhất và QR. Huy hiệu cấp một lần theo học viên, loại và chương trình. |
+
 ### Quy tắc lưu và hiển thị thời gian
 
 * **Demo** — Dùng thời gian thật cộng với số ngày đã tăng trên đồng hồ mô phỏng.
 * **Bản triển khai thật** — Dùng thời gian hệ thống, lưu theo **UTC** và hiển thị theo **giờ Việt Nam**.
 
 ### Tài liệu nguồn
+
+**DDP LMS Unified Docs v1.0**, quy chuẩn 01–09 và F01–F17, trang 3–8.
 
 **Đặc tả chức năng LMS Đông Đô.docx**, mục **8. Mô hình dữ liệu**. Trường `minLevel` được đưa vào danh sách của [`webinars`](https://the20-1.gitbook.io/the20-docs/eJnZNjsV0EV747KsvBvo/webinar) vì tài liệu gốc mô tả trường này ở cột **Ghi chú**.

@@ -1,5 +1,9 @@
 # Chức năng site học viên
 
+### Học tập theo v1.0
+
+Bảng chức năng bên dưới ghi nhận hành vi demo. Với Module/Chapter/Lesson, xem [hoàn thành Video và Quiz](hoc-bai-va-lam-bai-kiem-tra.md) và [chứng nhận, Points, huy hiệu](chung-chi-va-thanh-tich.md).
+
 ### Khám phá và truy cập
 
 | Màn hình                       | Chức năng và quy tắc                                                                                                                                                                     | Yêu cầu đăng nhập                                    |

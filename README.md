@@ -7,6 +7,10 @@ description: >-
 
 # Tổng quan
 
+## Đặc tả LMS Core & Gamification v1.0
+
+Đọc [đối chiếu v1.0](doi-chieu-lms-core-v1.md) để xác định tiêu chí nghiệm thu khi tài liệu chức năng demo và PDF mô tả khác nhau. Các trang nghiệp vụ ghi rõ phạm vi áp dụng của quy tắc mới.
+
 ## Tài liệu nguồn
 
 * Đặc tả chức năng LMS Đông Đô: mô tả cách dự án hoạt động.

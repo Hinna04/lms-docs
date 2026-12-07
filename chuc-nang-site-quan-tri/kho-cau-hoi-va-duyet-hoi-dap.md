@@ -1,5 +1,9 @@
 # Kho câu hỏi và duyệt hỏi đáp
 
+### Cấu hình Quiz v1.0
+
+Xem [bảy loại câu hỏi, điều kiện đạt và cách tính điểm](../chuc-nang-site-hoc-vien/hoc-bai-va-lam-bai-kiem-tra.md). Mọi câu cùng trọng số và F07 lưu riêng First Attempt/Best Score. PDF không áp dụng Question Metadata Standard §8.9. Danh sách năm loại và luồng nhập câu bên dưới mô tả kho câu hỏi của demo.
+
 ### Quyền truy cập
 
 | Màn hình              | Quyền cần có | Phạm vi                                                |

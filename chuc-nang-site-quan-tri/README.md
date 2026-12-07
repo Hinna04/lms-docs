@@ -1,5 +1,9 @@
 # Chức năng site quản trị
 
+### Vận hành LMS Core v1.0
+
+F17 yêu cầu phân loại Lesson, duyệt trước xuất bản, rà soát nội dung phụ thuộc khi sửa Article, giám sát chốt tháng và ghi audit khi thu hồi chứng nhận/huy hiệu do gian lận. Quy trình quản trị bên dưới là mô tả site hiện có.
+
 ### Các màn hình quản trị
 
 | Nhóm menu     | Màn hình                     | Quyền truy cập                          | Chức năng và quy tắc                                                                                                                                                                                                                                                |

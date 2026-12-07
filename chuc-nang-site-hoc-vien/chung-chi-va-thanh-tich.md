@@ -1,5 +1,9 @@
 # Chứng chỉ và thành tích
 
+### Thành tích theo v1.0
+
+Hồ sơ hiển thị tên, tổng Points, số và danh sách chứng nhận, số và bộ sưu tập huy hiệu. Chứng nhận Module/Path cấp tự động khi đạt 100%, có PDF và xác thực ID/QR. Xem [điều kiện từng huy hiệu](../gamification-va-quy-tac-thuong/chung-nhan-va-huy-hieu-v1.md) và [bảng hạng tháng Chapter/Module](../gamification-va-quy-tac-thuong/points-va-xep-hang-thang.md). Các mục XP, cấp độ, chuỗi và bảng xếp hạng theo tuần/tháng/toàn thời gian bên dưới mô tả site hiện có.
+
 ### Mục đích
 
 Cho phép học viên xem chứng chỉ đã được cấp, theo dõi điểm XP, cấp độ, chuỗi ngày học, huy hiệu và thứ hạng.

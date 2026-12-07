@@ -1,5 +1,9 @@
 # Duyệt, cấp và thu hồi thưởng
 
+### Cấp tự động và thu hồi theo v1.0
+
+[Chứng nhận và huy hiệu v1.0](chung-nhan-va-huy-hieu-v1.md) được cấp tự động khi đủ điều kiện, có thể thu hồi do gian lận và có audit. Quy trình duyệt khoản thưởng bên dưới áp dụng cho bộ quy tắc thưởng hiện có.
+
 ### Mục đích
 
 Mô tả cách khoản thưởng được cấp tự động hoặc chuyển sang chờ duyệt, các thao tác của người duyệt và cách hệ thống lưu lịch sử thay đổi trạng thái.

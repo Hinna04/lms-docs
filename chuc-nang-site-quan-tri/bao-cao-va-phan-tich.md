@@ -1,5 +1,9 @@
 # Báo cáo và phân tích
 
+### Giám sát chốt tháng v1.0
+
+Quản trị giám sát chốt riêng từng Chapter và Module. Đối soát kỳ tháng, đối tượng đủ điều kiện, thứ hạng, delta thưởng và Top Performer theo [quy tắc xếp hạng](../gamification-va-quy-tac-thuong/points-va-xep-hang-thang.md). PDF chưa chốt giao diện báo cáo.
+
 ### Mục đích và quyền truy cập
 
 Màn hình **Báo cáo và phân tích** giúp đội quản trị theo dõi quá trình học, chất lượng bài kiểm tra, mức độ tham gia webinar và kết quả của chương trình thưởng. Tài khoản cần quyền `reports` để mở màn hình. Vai trò **Chỉ xem báo cáo** có quyền này.

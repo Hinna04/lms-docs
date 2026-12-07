@@ -1,5 +1,9 @@
 # Gamification và quy tắc thưởng
 
+### Gamification theo v1.0
+
+Bốn trụ cột là Progress, Points, Badges và Certificates. Xem [Points và xếp hạng tháng](points-va-xep-hang-thang.md) và [Chứng nhận và huy hiệu](chung-nhan-va-huy-hieu-v1.md). Các quy tắc sự kiện và ví dụ XP bên dưới thuộc đặc tả hiện có của demo.
+
 ### Cách hệ thống xét thưởng
 
 1. Hệ thống phát sự kiện khi học viên thực hiện một hoạt động đủ điều kiện ghi nhận.

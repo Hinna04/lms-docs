@@ -1,5 +1,9 @@
 # Quản lý học viên và yêu cầu
 
+### Dữ liệu học tập v1.0
+
+Đối chiếu hoàn thành và tiến độ theo Lesson dùng chung, First Attempt/Best Score và tổng Points theo [mô hình dữ liệu](../mo-hinh-du-lieu.md). Quy định F17 không mặc định sửa tay Points hoặc Quiz. Các thao tác XP và ngoại lệ của site hiện có cần xác nhận phạm vi khi chuyển sang v1.0.
+
 ### Quyền truy cập
 
 | Quyền             | Phạm vi                                                                                  |

@@ -1,5 +1,9 @@
 # Nhật ký hoạt động học
 
+### Thời gian học và Actual Duration v1.0
+
+Chỉ số thời gian học trong nhật ký và Actual Duration xét Speed Bonus có cách tính riêng. Actual Chapter là Completion TS trừ Start TS, gồm thời gian nghỉ và thoát LMS. Actual Module là tổng Actual Chapter, bỏ khoảng nghỉ giữa các Chapter.
+
 ### Mục đích
 
 Ghi nhận hoạt động của học viên để tính thời gian học, đánh giá mức nắm vững theo chủ đề và hiển thị dữ liệu trong báo cáo quản trị.

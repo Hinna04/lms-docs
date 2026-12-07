@@ -1,5 +1,9 @@
 # Khoảng cách giữa demo và bản thật
 
+### Tiêu chí nghiệm thu LMS Core v1.0
+
+Xem [bảng đối chiếu và các quyết định cần xác nhận](doi-chieu-lms-core-v1.md) cho thay đổi về Quiz, Video, tiến độ, Points và xếp hạng tháng.
+
 ### Hạng mục triển khai
 
 | Hạng mục                      | Demo hiện tại                                                  | Bản thật cần triển khai                                                                                   |
