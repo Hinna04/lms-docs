@@ -1,8 +1,11 @@
 # Chứng nhận và huy hiệu v1.0
 
-### Chứng nhận
+### Chứng nhận (cập nhật FRS 09/12/2026)
 
-Cấp tự động khi Module hoặc Learning Path đạt 100%, kể cả khi bảng xếp hạng tháng chưa chốt. Chứng nhận có hiệu lực vô thời hạn, có thể thu hồi do gian lận và có nhật ký. Chapter và Lesson là cấp ghi nhận tiến độ. Việc cấp chứng nhận không yêu cầu thi bổ sung và không cộng Points.
+Cấp tự động khi Khóa học / Module hoặc Lộ trình chuẩn đạt 100%, kể cả khi bảng xếp hạng tháng chưa chốt. **Lộ trình cá nhân không cấp chứng nhận hay huy hiệu riêng** (chỉ cấp theo từng khóa học). Chứng nhận có hiệu lực vô thời hạn, có thể thu hồi và có nhật ký thao tác. Việc cấp chứng nhận không yêu cầu thi bổ sung và không cộng Points.
+
+* **Thu hồi Chứng nhận & Huy hiệu:** Khi quản trị viên thu hồi Chứng nhận của một khóa học, **Huy hiệu Hoàn thành** của khóa đó sẽ **tự động bị thu hồi theo**; các Huy hiệu khác (*Thành thạo*, *Học nhanh*, *Top đầu*) do quản trị viên **chọn giữ lại hoặc thu hồi cùng lúc**. Mất Huy hiệu **không bị trừ điểm đã nhận**.
+* **Hiển thị sau thu hồi:** Chứng nhận bị thu hồi vẫn hiện trong danh sách với nhãn **"Đã thu hồi"**, không tính vào tổng số chứng nhận và **không cho tải PDF**. Huy hiệu bị thu hồi sẽ bị **ẩn khỏi bộ sưu tập**.
 
 Chứng nhận PDF có chín trường theo thứ tự: **Certificate ID**, **Learner Name**, **Programme Name**, **Programme ID**, **Difficulty**, **Duration** (Estimated Duration), **Completion Date**, **Issued by** (Đông Đô Partners), **Verification QR Code**. Có thể xác thực bằng ID hoặc QR. Đây là chứng nhận đào tạo nội bộ.
 

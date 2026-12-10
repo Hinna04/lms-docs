@@ -22,11 +22,13 @@ Khảo sát giúp LMS thu thập thông tin từ học viên và cập nhật c�
 * Đối tượng nhận khảo sát được cấu hình theo **nhóm khách hàng**.
 * Khảo sát có thể xuất hiện khi học viên **vào hệ thống lần đầu**, **hoàn thành một khóa học được chỉ định** hoặc theo lịch **lặp lại sau ít nhất 7 ngày**.
 
-### Luồng trả lời của học viên
+### Luồng trả lời của học viên (cập nhật FRS 09/12/2026)
 
-1. Học viên mở khảo sát từ banner trên trang chủ và trả lời trên một trang.
-2. Nếu chọn **Để sau**, banner khảo sát được ẩn trong **3 ngày**.
-3. Khi học viên nộp, hệ thống lưu lượt trả lời theo phiên bản khảo sát, cập nhật ngay các thuộc tính đã ánh xạ, ghi nhật ký hoạt động và phát sự kiện `survey.submitted`.
+1. Khảo sát là **hoàn toàn tùy chọn**: học viên mới vào có thể bỏ qua mà **không bị chặn học**; chỉ dùng các lựa chọn có sẵn để phục vụ gợi ý khóa học phù hợp.
+2. Học viên mở khảo sát từ banner trên trang chủ và trả lời trên một trang.
+3. Nếu chọn **Để sau**, banner khảo sát được ẩn trong **3 ngày**.
+4. Khi học viên nộp, hệ thống lưu lượt trả lời theo phiên bản khảo sát, cập nhật ngay các thuộc tính đã ánh xạ, ghi nhật ký hoạt động và phát sự kiện `survey.submitted`.
+5. Mọi thao tác **xem câu trả lời khảo sát / hồ sơ của học viên khác** từ phía quản trị đều được ghi nhận nhật ký thao tác (audit).
 
 Khảo sát thu thập thông tin và ý kiến. Câu trả lời không được chấm đúng hoặc sai.
 

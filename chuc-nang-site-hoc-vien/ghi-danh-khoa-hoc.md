@@ -14,6 +14,11 @@ Cho phép học viên tự ghi danh vào khóa học khi đạt cấp độ XP t
 2. Nếu học viên đã đăng nhập nhưng chưa đủ cấp, hệ thống hiển thị thêm cấp độ hiện tại và tổng XP của học viên. Học viên chưa thể tự ghi danh.
 3. Nếu học viên đã đăng nhập và đạt cấp độ yêu cầu, học viên có thể bấm **Ghi danh** và tham gia khóa học mà không cần người duyệt.
 
+#### Khóa nền và Điểm yêu cầu vào khóa (cập nhật FRS 09/12/2026)
+
+* **Khóa nền:** Được gắn ở **cấp Khóa học** (tối đa 2 khóa), chỉ mang tính gợi ý, **không chặn vào học**.
+* **Điểm yêu cầu vào khóa:** Khóa học có thể đặt mức điểm tối thiểu để mở khóa (mặc định là `0`). Người đã trả phí hoặc được cấp quyền thì vào học thẳng. Học viên đã mở khóa trước đó sẽ **không bị khóa lại** nếu mức điểm yêu cầu thay đổi sau này.
+
 #### Điều kiện về cấp độ XP
 
 Cấp độ học viên được xác định theo tổng XP tại năm mốc **0, 200, 600, 1.200 và 2.500 XP** trong demo. Cấp độ XP tối thiểu của khóa là điều kiện nghiệp vụ duy nhất để học viên tự ghi danh. Mốc XP và cấp tối thiểu của từng khóa cần được xác nhận cho bản triển khai chính thức.

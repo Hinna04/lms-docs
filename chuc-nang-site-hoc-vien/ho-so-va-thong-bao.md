@@ -8,11 +8,11 @@ Cho phép học viên quản lý thông tin cá nhân, tài khoản liên kết,
 
 | Tab                              | Chức năng                                                                                            |
 | -------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| **Thông tin**                    | Xem thông tin cá nhân của học viên.                                                                  |
+| **Thông tin**                    | Xem thông tin cá nhân và **chỉ hiện tổng điểm** (không hiện bảng lịch sử cộng điểm).                 |
 | **Liên kết tài khoản giao dịch** | Quản lý liên kết giữa tài khoản LMS và tài khoản giao dịch.                                          |
 | **Thiết bị và phiên**            | Xem các thiết bị và phiên đăng nhập, có thể đăng xuất thiết bị khác.                                 |
 | **Đồng ý và quyền riêng tư**     | Quản lý lựa chọn đồng ý và gửi yêu cầu xuất hoặc xóa dữ liệu cá nhân.                                |
-| **Chứng chỉ**                    | Xem chứng chỉ đã được cấp. Quy tắc cấp và xác thực được mô tả tại trang **Chứng chỉ và thành tích**. |
+| **Chứng chỉ**                    | Xem chứng chỉ đã được cấp. Chứng chỉ bị thu hồi hiện nhãn **"Đã thu hồi"**, không tính vào tổng số và không cho tải PDF. |
 | **Cài đặt thông báo**            | Bật hoặc tắt riêng kênh email và push theo từng loại thông báo.                                      |
 
 **Ví dụ minh họa.** Học viên đang dùng điện thoại và muốn đăng xuất tài khoản trên máy tính đã dùng trước đó. Học viên vào **Hồ sơ → Thiết bị và phiên**, chọn phiên trên máy tính và thực hiện đăng xuất.

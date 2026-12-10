@@ -23,8 +23,10 @@ Khi khách chưa đăng nhập xem khóa học hoặc webinar, hệ thống dùn
 | **Duyệt thưởng**      | `rewards.approve`, `students`, `reports`                                                                                                                                        | Xử lý hàng chờ duyệt trong mục **Thưởng**.                                                     |
 | **Chỉ xem báo cáo**   | `reports`                                                                                                                                                                       | Xem **Báo cáo và phân tích**.                                                                  |
 
-### Quy tắc kiểm tra quyền
+### Quy tắc kiểm tra quyền và phân quyền linh hoạt (cập nhật FRS 09/12/2026)
 
+* **Phân quyền linh hoạt theo đầu việc:** Hệ thống hỗ trợ gán quyền linh hoạt theo từng đầu việc cụ thể cho từng nhân sự (không bó buộc theo nhóm vai trò cố định), và luôn đảm bảo có **ít nhất 1 người giữ quyền quản lý phân quyền**.
+* **Giám sát nhật ký (Audit):** Mọi thao tác chỉnh sửa nội dung, thu hồi chứng nhận hoặc **xem hồ sơ / câu trả lời khảo sát của học viên khác** đều được ghi nhận nhật ký để kiểm tra khi cần.
 * Mỗi mục menu quản trị có danh sách quyền được chấp nhận. Người dùng có **ít nhất một quyền khớp** trong danh sách thì mở được mục đó. Mục ngoài quyền hiển thị mờ và bị khóa.
 * **Việc cần làm** mở cho cả sáu vai trò quản trị. Mỗi người chỉ thấy các việc thuộc phạm vi quyền của mình.
 * Máy chủ phải kiểm tra quyền trên **từng API**. Khi giảng viên sửa khóa học, máy chủ phải kiểm tra tài khoản đang đăng nhập có phải chủ sở hữu khóa hay không.

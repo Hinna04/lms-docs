@@ -2,39 +2,27 @@
 
 ### Cách tổ chức nội dung
 
-LMS Đông Đô tổ chức nội dung theo **chủ đề** và **lộ trình**. Cả hai tham chiếu cùng Lesson ID trong thư viện dùng chung. Bốn lộ trình gồm **Beginner**, **Intermediate**, **Advanced** và **Personalized**. Lesson đã hoàn thành ở Module được công nhận khi xét hoàn thành lộ trình.
+LMS Đông Đô tổ chức nội dung theo **chủ đề** và **lộ trình**.
+
+* **Lộ trình học tập (cập nhật FRS 09/12/2026):** Lộ trình chuẩn gồm các **Khóa học** xếp theo thứ tự (thay cho danh sách bài học lẻ). Học viên có thể theo nhiều lộ trình cùng lúc — hoàn thành 1 khóa học được tính cho tất cả các lộ trình có chứa khóa đó. Muốn lưu gợi ý thành **lộ trình cá nhân** thì bắt buộc làm bài kiểm tra trình độ trước; lộ trình cá nhân không cấp chứng nhận hay huy hiệu riêng (chỉ cấp theo từng khóa học).
 
 ### Khám phá theo chủ đề
 
-Nội dung trong thư viện được tổ chức theo cấu trúc **Module → Chapter → Lesson**.
+Nội dung trong thư viện được tổ chức theo cấu trúc **Khóa học / Module → Chương (Chapter) → Bài học (Lesson)**. Khóa học có thể gắn **Khóa nền** ở cấp Khóa học (tối đa 2 khóa, chỉ mang tính gợi ý, không chặn vào học) và **Điểm yêu cầu** tối thiểu để mở khóa.
 
-### 34 trường metadata theo thứ tự hiển thị
+### Metadata và học liệu (cập nhật FRS 09/12/2026)
 
-| # | Module | Chapter | Lesson |
-| --- | --- | --- | --- |
-| 1 | Name | Name | Name |
-| 2 | ID | ID | ID |
-| 3 | Overview | Overview | Overview |
-| 4 | Expected outcomes | Expected outcomes | Module |
-| 5 | Numbers of Chapters | Prerequisites | Chapter |
-| 6 | Difficulty | Difficulty | Difficulty |
-| 7 | Duration | Number of lessons | Learning outcomes |
-| 8 | Certificate / Badge | Duration | Prerequisites |
-| 9 | Points gain | Points gain | Duration |
-| 10 | Progress tracking bar | Progress tracking bar | Keywords |
-| 11 | — | Resources | Article |
-| 12 | — | — | Video |
-| 13 | — | — | Quiz |
+* **Metadata chính thức:** Chuẩn hóa còn **31 thông tin chính thức** (bỏ bài viết riêng ở bài học, bỏ khóa nền ở cấp bài học/chương, bổ sung phần Tài liệu và Quiz vào trang Chương).
+* **Bài đọc & Tài liệu PDF:** Bỏ bài viết (`Article`) riêng ở từng bài học (chỉ giữ phần tóm tắt ý chính). Mỗi khóa học có **1 file PDF dùng chung** cho cả khóa (đọc tự chọn, không bắt buộc).
+* **Vị trí Quiz:** Chuyển Quiz từ cấp Bài học lên **cấp Chương (Chapter)**. Mỗi chương có 1 bài Quiz bắt buộc; ngân hàng câu hỏi ít nhất gấp đôi số câu ra đề.
 
-Tên trường bằng tiếng Anh, giá trị nội dung bằng tiếng Việt. Mã theo mẫu `M1`, `M1C1`, `M1C1L1`. Số Chapter/Lesson, độ khó cấp cha, Duration, Points, Progress và Cert/Badge do hệ thống tính. Lesson có đúng 13 trường hiển thị, Points Lesson và điểm Quiz được lưu cho bộ tính nội bộ.
+### Độ khó, thời lượng và tiến độ (cập nhật FRS 09/12/2026)
 
-### Độ khó, thời lượng và tiến độ
-
-- **Difficulty:** Lesson được phân loại thủ công B/I/A = 1/2/3. Chapter làm tròn trung bình độ khó Lesson. Module làm tròn trung bình độ khó Chapter đã tính, mỗi Chapter có trọng số bằng nhau. Mốc 1,5 lên Intermediate, 2,5 lên Advanced. Chapter/Module rỗng có Difficulty `NULL`. Cần xác nhận cách xử lý Module chứa cả Chapter rỗng lẫn Chapter đã phân loại.
-- **Estimated Duration:** Tính bằng giây nguyên, hiển thị giờ và phút. `Video = ROUND(thời lượng Video đề xuất × 1,20)`, `Quiz = ROUND(tổng thời gian cơ sở của câu hỏi × 1,20)`, `Lesson = Video + Quiz`, `Chapter = ROUND(1,10 × tổng Lesson)`, `Module = ROUND(1,05 × tổng Chapter)`. Buffer lũy kế trước sai số làm tròn là 20%, 32% và 38,6%. Ví dụ Video 240 giây và 5 Single Choice cho Lesson 468 giây. Hai Lesson như vậy cho Chapter 1.030 giây. Hai Chapter như vậy cho Module 2.163 giây.
-- **Actual Duration:** Chapter lấy thời điểm hoàn thành trừ thời điểm bắt đầu, gồm thời gian nghỉ và thoát LMS. Module cộng Actual của từng Chapter, bỏ khoảng nghỉ giữa các Chapter. Actual theo quy chuẩn này phục vụ Speed Bonus ở Chapter/Module.
-- **Progress:** 100 × số Lesson hoàn thành / tổng Lesson ở cấp tương ứng. Mọi Lesson có trọng số bằng nhau. Ví dụ hai Chapter đạt 1/2 và 3/3 cho Module 4/5 = 80%. Thanh tiến độ có số mốc bằng tổng Lesson và khởi tạo ở 0%.
-- **Phạm vi tính:** Article là học liệu đọc tự chọn. Article, Resources, Live Sessions và Trading Challenges nằm ngoài Estimated Duration. Resources, Live Sessions và Trading Challenges nằm ngoài Points Gain và Progress Tracking.
+* **Difficulty:** Lesson được phân loại thủ công Beginner / Intermediate / Advanced (1 / 2 / 3), tổng hợp lên Chapter và Khóa học/Module.
+* **Estimated Duration:** **Bỏ hoàn toàn thời gian dự phòng (buffer)** ở Video, Quiz, Chương và Khóa học. Thời lượng bài học = **độ dài thật của Video**; thời lượng chương = **tổng thời lượng bài học + thời lượng Quiz của chương**.
+* **Actual Duration:** **Bỏ nút "Bắt đầu chương"**. Thời gian học thực tế được **tự động tính** từ lúc học viên mở bài học đầu tiên bất kỳ trong chương cho đến khi hoàn thành chương (tính cả lúc nghỉ).
+* **Progress:** Tiến độ được đếm theo bước: **mỗi bài học = 1 bước**, **mỗi Quiz chương = 1 bước**. Bài học xong khi xem hết Video **95%**; chương xong khi xong hết bài học và đạt Quiz chương từ **80 điểm** trở lên. Mở chương tuần tự (xong chương trước mới mở chương sau).
+* **Phạm vi tính:** File PDF dùng chung của khóa là học liệu đọc tự chọn, không chặn hoàn thành. Live Sessions và Trading Challenges nằm ngoài Points Gain và Progress Tracking.
 
 ### Quy chuẩn sản xuất học liệu
 

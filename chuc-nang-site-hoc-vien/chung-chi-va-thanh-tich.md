@@ -1,8 +1,8 @@
 # Chứng chỉ và thành tích
 
-### Thành tích theo v1.0
+### Thành tích theo v1.0 (cập nhật FRS 09/12/2026)
 
-Hồ sơ hiển thị tên, tổng Points, số và danh sách chứng nhận, số và bộ sưu tập huy hiệu. Chứng nhận Module/Path cấp tự động khi đạt 100%, có PDF và xác thực ID/QR. Xem [điều kiện từng huy hiệu](../gamification-va-quy-tac-thuong/chung-nhan-va-huy-hieu-v1.md) và [bảng hạng tháng Chapter/Module](../gamification-va-quy-tac-thuong/points-va-xep-hang-thang.md). Các mục XP, cấp độ, chuỗi và bảng xếp hạng theo tuần/tháng/toàn thời gian bên dưới mô tả site hiện có.
+Hồ sơ cá nhân hiển thị tên, **chỉ hiện tổng điểm** (không hiện bảng lịch sử cộng điểm), số và danh sách chứng nhận, bộ sưu tập huy hiệu. Trang khóa học hiển thị 2 con số rõ ràng: **Điểm cơ bản của khóa** và **Điểm bạn đã nhận**. Chứng nhận bị thu hồi vẫn hiện trong danh sách với nhãn **"Đã thu hồi"**, không tính vào tổng số chứng nhận và không cho tải PDF; huy hiệu bị thu hồi bị **ẩn khỏi bộ sưu tập** (không bị trừ điểm đã nhận). Lộ trình cá nhân không cấp chứng nhận hay huy hiệu riêng. Xem [điều kiện từng huy hiệu](../gamification-va-quy-tac-thuong/chung-nhan-va-huy-hieu-v1.md) và [bảng hạng tháng Chapter/Module](../gamification-va-quy-tac-thuong/points-va-xep-hang-thang.md). Các mục XP, cấp độ, chuỗi và bảng xếp hạng theo tuần/tháng/toàn thời gian bên dưới mô tả site hiện có.
 
 ### Mục đích
 

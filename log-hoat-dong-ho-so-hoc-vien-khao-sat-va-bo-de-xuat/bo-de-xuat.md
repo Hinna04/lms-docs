@@ -1,8 +1,16 @@
 # Bộ đề xuất
 
-### Cá nhân hóa theo F15 v1.0
+### Gợi ý học tập thông minh (cập nhật FRS 09/12/2026)
 
-Theo chủ đề, dùng sở thích từ khảo sát để đề xuất Course/Path. Theo cấp độ, dùng bài kiểm tra kiến thức và kỳ vọng để đề xuất Path. Kết quả tham chiếu Lesson ID hợp lệ trong Lesson Library. Logic chọn bài của F15 chờ Product chốt D19. Bảng trọng số bên dưới mô tả bộ đề xuất hiện có.
+* **Số lượng & 4 mức ưu tiên:** Hệ thống gợi ý tối đa **3 khóa học** kèm lý do theo **4 mức ưu tiên**: `Lỗi giao dịch → Học dở → Muốn học → Lộ trình`. Mỗi gợi ý có nút **"Không quan tâm"** (ẩn trong **30 ngày**).
+* **Đánh giá trình độ từng chương:** Dựa trên kết quả gần nhất của Quiz chương hoặc bài kiểm tra trình độ: từ **80 điểm trở lên** là *Đã vững*, **dưới 80** là *Còn yếu*, chưa làm là *Chưa biết*.
+* **Xử lý khi phát hiện lỗi giao dịch ở chương đã vững:** Nếu phát hiện vấn đề từ dữ liệu giao dịch (chỉ đọc khi học viên đồng ý) ở một chương mà học viên đã học vững, hệ thống **không gợi ý học lại** mà **tạo 1 phiếu để bộ phận Chăm sóc khách hàng hỗ trợ**.
+* **Ưu tiên Khóa nền:** Nếu khóa học được gợi ý có khóa nền mà học viên chưa vững, hệ thống ưu tiên **chèn khóa nền lên trước** rồi lấy tối đa **3 khóa học** hiển thị.
+* **Lộ trình cá nhân:** Muốn lưu gợi ý thành lộ trình cá nhân thì bắt buộc làm bài kiểm tra trình độ trước.
+
+### Cá nhân hóa theo F15 v1.0 (trước đây)
+
+Theo chủ đề, dùng sở thích từ khảo sát để đề xuất Course/Path. Theo cấp độ, dùng bài kiểm tra kiến thức và kỳ vọng để đề xuất Path. Bảng trọng số bên dưới mô tả bộ đề xuất trên bản demo.
 
 ### Mục đích
 

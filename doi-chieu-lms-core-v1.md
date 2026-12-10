@@ -1,6 +1,20 @@
 # Đối chiếu LMS Core & Gamification v1.0
 
-Nguồn đối chiếu là **DDP LMS Unified Docs v1.0**, 10 trang. Dùng v1.0 để nghiệm thu F01–F17 trong phạm vi LMS Core & Gamification. Các trang demo tiếp tục mô tả hành vi hiện có, phục vụ đối chiếu trước khi triển khai.
+Nguồn đối chiếu là **DDP LMS Unified Docs v1.0** (10 trang) và bản **Tóm tắt thay đổi FRS chốt ngày 09/12/2026** của PO. Dùng các quy tắc đã chốt ngày 09/12/2026 làm chuẩn nghiệp vụ mới nhất cho trải nghiệm học tập, tính điểm, chứng nhận, gợi ý học tập và phân quyền; các trang demo tiếp tục phục vụ đối chiếu trước khi triển khai.
+
+### Cập nhật nghiệp vụ theo quyết định PO chốt ngày 09/12/2026
+
+| Chủ đề | Quy chuẩn trước đây | Cập nhật mới (chốt 09/12/2026) |
+| --- | --- | --- |
+| Bài đọc & Tài liệu PDF | Mỗi bài học có bài viết (Article) riêng. | Bỏ bài viết riêng ở từng bài học (chỉ giữ tóm tắt ý chính); mỗi khóa có **1 file PDF dùng chung** (đọc tự chọn, không bắt buộc). |
+| Vị trí Quiz | Mỗi bài học có Quiz riêng. | Chuyển Quiz lên **cấp Chương (Chapter)**; mỗi chương 1 Quiz bắt buộc, ngân hàng câu hỏi ít nhất gấp đôi số câu ra đề. |
+| Thời lượng dự kiến & thực tế | Nhân buffer ở Video/Quiz/Chương/Khóa; bấm nút "Bắt đầu chương". | **Bỏ hoàn toàn buffer**. Thời lượng bài = độ dài thật Video; bỏ nút "Bắt đầu chương", tự tính từ lúc mở bài đầu tiên đến khi xong chương (tính cả lúc nghỉ). |
+| Video, Hoàn thành & Tiến độ | Xem đủ 90% Video; không khóa chương tuần tự; tiến độ đếm bài học. | Tăng lên **95% độ dài Video** (tối đa 1,5x); **mở chương tuần tự**; bài xong khi xong Video 95%, chương xong khi xong bài + Quiz chương ≥ 80 (trước làm tròn); tiến độ đếm theo bước (1 bài = 1 bước, 1 Quiz chương = 1 bước). |
+| Sửa nội dung khóa đã xuất bản | Áp dụng ngay khi sửa. | Thêm/bớt bài học áp dụng **sau 7 ngày** (chỉnh được số ngày); Video/PDF/Quiz áp dụng ngay khi duyệt. Người soạn không tự duyệt bài mình. |
+| Khóa nền & Điểm vào khóa | Khóa nền ở bài/chương; chưa có điểm yêu cầu vào khóa. | Khóa nền ở **cấp Khóa học** (tối đa 2 khóa, chỉ gợi ý, không chặn); thêm **Điểm yêu cầu** mở khóa (mặc định 0; đã trả phí/cấp quyền vào thẳng; không khóa lại người đã mở). |
+| Điểm thưởng, Xếp hạng & Thu hồi | Điểm chương cộng từ bài; hạng tháng theo trung bình Quiz bài; thu hồi chưa quy định chi tiết huy hiệu/hồ sơ. | Đạt Quiz chương lần đầu cộng vào điểm cơ bản chương; hạng tháng dùng **điểm lần đầu Quiz chương**; thưởng bù tốc độ khóa đạt tổng **10%**; thu hồi Chứng nhận tự động thu hồi Huy hiệu Hoàn thành (các huy hiệu khác chọn giữ/thu hồi, không trừ điểm); hồ sơ chỉ hiện tổng điểm. |
+| Lộ trình, Gợi ý & Khảo sát | Lộ trình là bài học lẻ; gợi ý đơn giản. | Lộ trình là danh sách **Khóa học** (lưu lộ trình cá nhân cần làm bài test trình độ trước); gợi ý tối đa **3 khóa** theo 4 mức ưu tiên (`Lỗi giao dịch → Học dở → Muốn học → Lộ trình`), nút "Không quan tâm" (ẩn 30 ngày); khảo sát tùy chọn, không chặn học. |
+| Quản trị & Phân quyền | Bó buộc theo nhóm vai trò cố định. | Phân quyền linh hoạt theo đầu việc cho từng nhân sự (ít nhất 1 người giữ quyền phân quyền); ghi audit cả thao tác xem hồ sơ/khảo sát học viên khác. |
 
 | Chủ đề | Tài liệu hiện có | Điểm mới hoặc khác theo PDF |
 | --- | --- | --- |

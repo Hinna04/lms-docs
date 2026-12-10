@@ -8,15 +8,19 @@ Cho phép học viên theo dõi khóa đang học, xem bài giảng, sử dụng
 
 Học viên cần đăng nhập để mở **Trang chủ học viên**. Trang hiển thị các khóa đang học, nội dung được đề xuất, webinar sắp diễn ra, điểm XP và chuỗi ngày học.
 
-### Hoàn thành Lesson theo v1.0
+### Hoàn thành Lesson, Chương và Quiz (cập nhật FRS 09/12/2026)
 
-Mỗi Lesson gồm Article đọc tự chọn, một Video bắt buộc và một Quiz bắt buộc. Trình học hiển thị Video, Difficulty, Duration, Key Takeaways trích từ Article, liên kết Article và Quiz. Hệ thống tự ghi nhận Video Completed sau khi xem hết. Tua tới cuối hoặc dừng sớm chưa đủ điều kiện và không có nút xác nhận thủ công.
+* **Tài liệu & Video bài học:** Bỏ bài viết (`Article`) riêng ở từng bài học, chỉ giữ phần tóm tắt ý chính; mỗi khóa học có **1 file PDF dùng chung** (đọc tự chọn, không bắt buộc). Học viên cần xem đủ **95% độ dài Video** (tốc độ tối đa 1,5 lần) để hoàn thành bài học; tua tới cuối hoặc dừng sớm chưa đủ điều kiện. Nếu thay Video mới: người đã xem xong vẫn giữ nguyên trạng thái hoàn thành, người đang xem dở xem lại từ đầu.
+* **Thứ tự học & Thời gian học thực tế:** Hệ thống **mở chương tuần tự** (xong chương trước mới mở chương sau). Bỏ nút "Bắt đầu chương" — thời gian học thực tế được **tự động tính** từ lúc học viên mở bài học đầu tiên bất kỳ trong chương cho đến khi hoàn thành chương (tính cả lúc nghỉ).
+* **Quiz cấp Chương:** Quiz được chuyển lên **cấp Chương (Chapter)**; mỗi chương có 1 bài Quiz bắt buộc (ngân hàng câu hỏi ít nhất gấp đôi số câu ra đề). Học viên phải xem hết Video (95%) của **tất cả các bài học trong chương** mới được làm Quiz chương (nếu thiếu, hệ thống báo rõ bài nào chưa xem xong). Quiz đã mở sẽ không bị khóa lại nếu chương được chỉnh sửa sau đó.
+* **Điều kiện hoàn thành & Tiến độ:**
+  * `Bài học hoàn thành` = xem hết Video **95%**.
+  * `Chương hoàn thành` = hoàn thành tất cả bài học trong chương **AND** đạt Quiz chương từ **80 điểm trở lên** (xét dựa trên điểm thực tế trước khi làm tròn).
+  * Tiến độ đếm theo bước: **mỗi bài học = 1 bước**, **mỗi Quiz chương = 1 bước**.
 
-`Lesson Completed = Video Completed AND Best Score ≥ 80`. Khi lần đầu đạt cả hai, hệ thống cộng Base Points một lần và tăng một mốc tiến độ Chapter/Module. Ví dụ Quiz 100 và Video chưa xong thì Lesson vẫn đang học. Video đã xong và Best Score đúng 80 thì hoàn thành dù Article chưa đọc.
+### Quy chuẩn câu hỏi Quiz (v1.0)
 
-### Quiz theo v1.0
-
-Một Quiz mỗi Lesson, mặc định Beginner / Intermediate / Advanced có 5 / 10 / 15 câu và có thể chỉnh số câu. Điều kiện đạt là `100 × số câu đúng / tổng số câu ≥ 80`. Mọi câu đồng trọng số, đúng 1 điểm, sai hoặc bỏ trống 0 điểm. Multiple Answers chỉ đúng khi chọn đủ và chính xác toàn bộ đáp án. Với 7 câu cần đúng ít nhất 6 câu.
+Mặc định Beginner / Intermediate / Advanced có 5 / 10 / 15 câu và có thể chỉnh số câu. Điều kiện đạt là `100 × số câu đúng / tổng số câu ≥ 80` (dựa trên điểm thực tế trước khi làm tròn). Mọi câu đồng trọng số, đúng 1 điểm, sai hoặc bỏ trống 0 điểm. Multiple Answers chỉ đúng khi chọn đủ và chính xác toàn bộ đáp án. Với 7 câu cần đúng ít nhất 6 câu.
 
 | Loại câu hỏi | Cấp hỗ trợ | Thời gian cơ sở |
 | --- | --- | --- |
@@ -28,9 +32,9 @@ Một Quiz mỗi Lesson, mặc định Beginner / Intermediate / Advanced có 5 
 | Scenario Analysis | I, A | 120 giây |
 | Complex Case Study | A | Xác định thủ công |
 
-Thời gian Quiz ước tính áp dụng buffer 20% theo [quy chuẩn thời lượng](../cau-truc-noi-dung-hoc.md). Phân bổ Bloom tham chiếu theo cấp B (Nhận biết 60%, Hiểu 40%), I (Nhận biết 20%, Hiểu 40%, Vận dụng 30%, Phân tích 10%), A (Hiểu 20%, Vận dụng 40%, Phân tích/Đánh giá 40%). Lượt làm và thời gian làm không giới hạn. Xáo trộn câu hỏi và đáp án khi phù hợp, hiện đáp án kèm giải thích sau nộp. Quiz thuộc Lesson, Chapter tổng hợp điểm để xếp hạng.
+Thời gian dự kiến Quiz lấy đúng tổng thời gian của các câu hỏi (**không nhân thêm thời gian dự phòng**). Phân bổ Bloom tham chiếu theo cấp B (Nhận biết 60%, Hiểu 40%), I (Nhận biết 20%, Hiểu 40%, Vận dụng 30%, Phân tích 10%), A (Hiểu 20%, Vận dụng 40%, Phân tích/Đánh giá 40%). Lượt làm và thời gian làm không giới hạn. Xáo trộn câu hỏi và đáp án khi phù hợp, hiện đáp án kèm giải thích sau nộp.
 
-First Attempt Score bất biến từ lần nộp đầu, Best Score là điểm cao nhất. Ví dụ lần đầu 60, lần sau 100 thì First = 60 và Best = 100. Xem [cách xếp hạng](../gamification-va-quy-tac-thuong/points-va-xep-hang-thang.md).
+First Attempt Score bất biến từ lần nộp đầu của Quiz chương (dùng cho xếp hạng tháng của chương), Best Score là điểm cao nhất để xét đạt. Xem [cách xếp hạng](../gamification-va-quy-tac-thuong/points-va-xep-hang-thang.md).
 
 ### Trình học và cấu hình bài kiểm tra trên demo
 
